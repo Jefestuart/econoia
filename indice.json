@@ -863,12 +863,12 @@
    "data": "2026-12-16",
    "arquivos": {
     "series.json": {
-     "bytes": 238263,
-     "sha256": "6df3af9b3439ef37f7d73f98c5ad5d8844beda41e63ce4bb64b846bb2b10612b"
+     "bytes": 238260,
+     "sha256": "edf312bc962b1b7b63b52fd8fed7aba2ec2b7fb489d8913077de683d853d2971"
     },
     "modelos.json": {
      "bytes": 27103,
-     "sha256": "d62eb78c2d42717d92d8fcb17457bc41f8bb8b813e24fbc937c9f768deaca89d"
+     "sha256": "84bb925446d9342b1cfd110f2572ab5209d47fafd2176e1f392f8e455598da55"
     }
    }
   }
