@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T17:01+00:00",
+ "atualizado": "2026-12-28T20:52+00:00",
  "janela_meses": 180,
  "series": {
   "ipca": {
@@ -452,8 +452,8 @@
    },
    "melhor": "sarima",
    "focus_12m": {
-    "mediana": 5.52,
-    "data": "2026-12-18"
+    "mediana": 5.5,
+    "data": "2026-12-24"
    }
   },
   "igpm": {
@@ -906,8 +906,8 @@
    },
    "melhor": "var",
    "focus_12m": {
-    "mediana": 4.86,
-    "data": "2026-12-18"
+    "mediana": 4.82,
+    "data": "2026-12-24"
    }
   }
  },
