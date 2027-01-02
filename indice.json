@@ -1079,6 +1079,19 @@
      "sha256": "918b2a77a9c6b8b650cd1c12adb241294a265a01901b9614ccf8f6c641715fad"
     }
    }
+  },
+  {
+   "data": "2027-01-02",
+   "arquivos": {
+    "series.json": {
+     "bytes": 238444,
+     "sha256": "383e8ffaa3ebee9df555c14bad50f2fcecccc2b25ab1e35b08120c15e28a6b13"
+    },
+    "modelos.json": {
+     "bytes": 27103,
+     "sha256": "b0ee318225414bf0f576e9f26247b861094abe565dcb82a7ce492ba0e7034aa4"
+    }
+   }
   }
  ]
 }
